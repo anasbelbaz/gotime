@@ -1,0 +1,6 @@
+/gotime
+gotime
+*.exe
+*.test
+*.out
+.DS_Store
